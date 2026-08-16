@@ -1,3 +1,5 @@
+
+
 # stitch-design
 
 A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) custom skill for automating high-fidelity UI prototyping with [Google Stitch](https://stitch.withgoogle.com/) via MCP.
@@ -46,6 +48,7 @@ This skill distills knowledge from:
 | Global style first | Define colors / fonts / vibe BEFORE specific elements |
 | Single change per prompt | Each prompt modifies ONE dimension only |
 | Visual precision | Use Hex codes, material adjectives |
+| Reserved zones | Explicitly mention system UI areas (WeChat capsule, iOS status bar, Android nav bar) |
 | Plain text preferred | Official recommendation: natural language, NOT XML/JSON |
 | Adjectives set the vibe | Words like `vibrant`, `minimalist` influence everything |
 | Reference by name | Always specify page name + component name + position |
@@ -56,6 +59,7 @@ This skill distills knowledge from:
 | 全局样式先行 | 在具体元素之前先定义颜色、字体、氛围 |
 | 每次只改一个维度 | 每个 prompt 只修改一个方面 |
 | 视觉精确 | 使用 Hex 色值、材质形容词 |
+| 预留区域 | 明确指明系统 UI 区域（微信胶囊、iOS 状态栏、Android 导航栏） |
 | 纯文本优先 | 官方建议使用自然语言，不要用 XML/JSON |
 | 形容词定基调 | `vibrant`、`minimalist` 等词直接影响全局风格 |
 | 按名称引用 | 始终指明页面名 + 组件名 + 位置 |
